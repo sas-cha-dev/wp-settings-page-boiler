@@ -1,0 +1,17 @@
+{
+    "name": "sas-cha-dev/wp-settings-page-boiler",
+    "type": "boilerplate",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "WpSettingsPageBoiler\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Sascha Schweitzer",
+            "email": "s.schweitzer.dev@posteo.de"
+        }
+    ],
+    "require": {}
+}
